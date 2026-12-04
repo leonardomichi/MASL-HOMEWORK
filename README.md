@@ -1,2 +1,6 @@
 # MASL-HOMEWORK
-This repository contain the homeworks done during the multivariate analysis and statistical learning course
+This repository contains the homework done during the Multivariate Analysis and Statistical Learning course.
+
+## Contents
+- `homework1.pdf`: report of the first homework
+- `simulazione_homework_1.r`: R code of the simulation
